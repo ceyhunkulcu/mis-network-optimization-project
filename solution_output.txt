@@ -1,0 +1,21 @@
+============================================================
+  CYBERSECURITY ATTACK-PATH ANALYSIS — RESULTS
+  Algorithm: Dijkstra's Shortest Path
+============================================================
+
+Source Node   : External_Network
+Target Node   : Database_Server
+
+CRITICAL ATTACK PATH (Least Resistance):
+  External_Network → Web_Server → Employee_Workstation → Database_Server
+
+TOTAL DIFFICULTY SCORE : 12
+(Lower score = easier for attacker to traverse)
+
+STEP-BY-STEP EDGE BREAKDOWN:
+  Step 1: External_Network → Web_Server  (Difficulty: 3)
+  Step 2: Web_Server → Employee_Workstation  (Difficulty: 6)
+  Step 3: Employee_Workstation → Database_Server  (Difficulty: 3)
+
+============================================================
+End of Report

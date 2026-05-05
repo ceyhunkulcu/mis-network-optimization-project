@@ -1,0 +1,6 @@
+# Python Dependencies — Cybersecurity Attack-Path Analysis Project
+# Install with: pip install -r requirements.txt
+
+networkx>=3.1        # Graph modeling and Dijkstra's algorithm implementation
+pandas>=2.0          # CSV data loading and DataFrame manipulation
+matplotlib>=3.7      # Network graph visualization and image export

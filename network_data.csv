@@ -1,0 +1,12 @@
+source,target,difficulty_score
+External_Network,External_Firewall,8
+External_Network,Web_Server,3
+External_Firewall,Web_Server,5
+Web_Server,Internal_Network,4
+Web_Server,Employee_Workstation,6
+Internal_Network,Employee_Workstation,2
+Internal_Network,Database_Server,7
+Employee_Workstation,Database_Server,3
+Employee_Workstation,Backup_Server,5
+Internal_Network,Backup_Server,6
+Backup_Server,Database_Server,4
